@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://trademark.allsiberia.com/sitemap.xml
